@@ -35,9 +35,6 @@ Run `main.py` and ask questions about the products, such as:
 - "What do users say about the battery life of the Paperwhite?"
 - "Is the Kindle Voyage worth the extra money?"
 
-## Files
-- `7817_1.csv`: Raw product data.
-- `preprocess.py`: Cleans and formats data into JSON.
-- `rag_model.py`: Contains the logic for the RAG pipeline.
-- `main.py`: Interactive CLI for user queries.
-- `chroma_db/`: Directory where the vector store is persisted.
+## Deployment
+- **GitHub Repository**: [deeksha133/Retail-Product-Knowledge-Assistant](https://github.com/deeksha133/Retail-Product-Knowledge-Assistant)
+- **Hugging Face Space**: [d-e-e-k-11/Retail-Product-Assistant](https://huggingface.co/spaces/d-e-e-k-11/Retail-Product-Assistant)
