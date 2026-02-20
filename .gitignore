@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+preprocessed_docs.json
+.vscode/
+.idea/
+.DS_Store
